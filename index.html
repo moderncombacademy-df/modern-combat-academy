@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Combat Academy</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; color: #333;}
+    header {background: #222; color: #fff; padding: 20px; text-align: center;}
+    nav {background: #444; padding: 10px; text-align: center;}
+    nav a {color: #fff; margin: 0 15px; text-decoration: none;}
+    section {padding: 20px;}
+    h1, h2 {text-align: center;}
+    .calendario {background: #fff; padding: 20px; border-radius: 8px; max-width: 600px; margin: auto;}
+    form {background: #fff; padding: 20px; border-radius: 8px; max-width: 600px; margin: auto;}
+    form p {margin-bottom: 15px;}
+    input, select, textarea {width: 100%; padding: 10px; margin-top: 5px;}
+    button {padding: 10px 20px; background: #222; color: #fff; border: none; cursor: pointer;}
+    button:hover {background: #555;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Modern Combat Academy</h1>
+    <p>Formação com Arma de Fogo e Treinamentos Operacionais</p>
+  </header>
+  <nav>
+    <a href="#cursos">Cursos</a>
+    <a href="#calendario">Calendário</a>
+    <a href="#inscricao">Inscrição</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="cursos">
+    <h2>Cursos</h2>
+    <p>Oferecemos cursos de formação de instrutores de armamento e tiro, treinamentos operacionais para segurança pública e privada.</p>
+  </section>
+
+  <section id="calendario">
+    <h2>Calendário de Cursos</h2>
+    <div class="calendario">
+      <ul>
+        <li>10/10/2025 - Curso de Formação de Instrutores</li>
+        <li>15/11/2025 - Treinamento Operacional Avançado</li>
+        <li>05/12/2025 - Manuseio e Uso de Armas</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="inscricao">
+    <h2>Inscreva-se em um Curso</h2>
+    <form name="inscricao-curso" method="POST" data-netlify="true">
+      <p>
+        <label>Nome: <input type="text" name="nome" required></label>
+      </p>
+      <p>
+        <label>E-mail: <input type="email" name="email" required></label>
+      </p>
+      <p>
+        <label>Curso desejado:
+          <select name="curso">
+            <option value="Formação de Instrutores">Formação de Instrutores</option>
+            <option value="Treinamento Operacional">Treinamento Operacional</option>
+            <option value="Manuseio e Uso de Armas">Manuseio e Uso de Armas</option>
+          </select>
+        </label>
+      </p>
+      <p>
+        <label>Mensagem: <textarea name="mensagem"></textarea></label>
+      </p>
+      <p>
+        <button type="submit">Enviar</button>
+      </p>
+    </form>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Email: contato@moderncombatacademy.com</p>
+    <p>Telefone: (00) 00000-0000</p>
+  </section>
+</body>
+</html>
